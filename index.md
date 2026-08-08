@@ -1,5 +1,5 @@
 ---
-last_updated: "2026.07.20"
+last_updated: "2026.07.31"
 
 site:
   url: "https://junsungkang.github.io/portfolio/"
@@ -32,7 +32,7 @@ stats:
     label: "출시한 제품·시스템"
   - value: "5명 팀 · 1년"
     label: "팀장 경험"
-  - value: "등록 5 · 공개 2"
+  - value: "등록 6 · 공개 2"
     label: "특허 성과"
 
 strengths:
@@ -177,8 +177,11 @@ skills:
 ai_keywords: ["Gemma", "Qwen", "gpt-oss", "Furiosa NPU 적용", "LLM Operations"]
 
 patents:
-  summary: "업무 중 발견한 문제와 해결 방법을 특허로 정리해 등록 5건, 공개 2건의 성과를 만들었습니다."
+  summary: "업무 중 발견한 문제와 해결 방법을 특허로 정리해 등록 6건, 공개 2건의 성과를 만들었습니다."
   items:
+    - title: "웹사이트 크롤링 자동화를 통한 머신러닝 모델 생성 시스템"
+      number: "KR 10-3000563 · 2026.07.31"
+      url: "https://doi.org/10.8080/1030005630000"
     - title: "데이터 기반의 머신러닝 모델 파이프라인을 자동으로 생성하기 위한 시스템"
       number: "KR 10-2700445 · 2024"
       url: "https://patents.google.com/patent/KR102700445B1/ko"
